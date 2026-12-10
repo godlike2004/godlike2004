@@ -35,4 +35,4 @@ An offline multimodal assistant that monitors astronaut well-being from face, vo
 
 ## Find me
 - GitHub: you're here
-- LinkedIn: <!-- add your LinkedIn URL here -->
+- LinkedIn: [Harshit Singh Rathore](https://www.linkedin.com/in/harshit-singh-rathore-661482343)

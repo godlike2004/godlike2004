@@ -1,6 +1,6 @@
 # Hi, I'm Harshit 👋
 
-B.Tech CSE student (2023–2027) at **Acropolis Institute of Technology and Research, Indore**. I build **privacy-first AI tools** that run on your own machine, and I analyse motorsport telemetry data. I'm looking for an internship in data analytics and AI.
+B.Tech CSE student (2023–2027) at **Acropolis Institute of Technology and Research, Indore**. I build **privacy-first AI tools** that run on your own machine, and I analyse motorsport telemetry data.
 
 ## What I've built
 
